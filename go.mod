@@ -211,3 +211,7 @@ require (
 )
 
 replace github.com/imdario/mergo => dario.cat/mergo v0.3.16
+
+replace github.com/jackc/pgx/v5 v5.8.0 => patch.socket.dev/gopatch/7725bc4a-ee16-4a03-b416-e870c40f3fcd/v5 v5.8.0-socketpatch.1
+
+replace golang.org/x/crypto v0.49.0 => patch.socket.dev/gopatch/0f27f041-20cb-46aa-bef4-13ec8df44b83 v0.49.0-socketpatch.1
